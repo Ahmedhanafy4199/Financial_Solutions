@@ -20,10 +20,14 @@ export const App: React.FC = () => {
     if (serviceName) {
       setConsultationService(serviceName);
     }
-    const contactElem = document.getElementById('contact');
-    if (contactElem) {
-      contactElem.scrollIntoView({ behavior: 'smooth' });
-    }
+    setTimeout(() => {
+      const targetElem =
+        document.getElementById('consultation-form') ||
+        document.getElementById('contact');
+      if (targetElem) {
+        targetElem.scrollIntoView({ behavior: 'smooth', block: 'start' });
+      }
+    }, 50);
   };
 
   const handleOpenCalculator = () => {

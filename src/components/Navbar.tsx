@@ -129,10 +129,11 @@ export const Navbar: React.FC<NavbarProps> = ({ onOpenConsultation, onOpenCalcul
             {/* Mobile Menu Button */}
             <div className="flex items-center gap-2 lg:hidden">
               {/* <button
+                type="button"
                 onClick={onOpenConsultation}
-                className="sm:hidden text-xs font-bold text-white bg-accent-red px-3 py-2 rounded-lg"
+                className="sm:hidden text-xs font-bold text-white bg-gradient-to-r from-accent-red to-accent-hover px-3 py-2 rounded-lg shadow-sm active:scale-95 transition"
               >
-                استشارة
+                احجز استشارة
               </button> */}
               <button
                 type="button"
@@ -177,7 +178,7 @@ export const Navbar: React.FC<NavbarProps> = ({ onOpenConsultation, onOpenCalcul
                   }}
                   className="w-full py-3 text-center text-sm font-bold text-white bg-gradient-to-r from-accent-red to-accent-hover rounded-xl shadow-md transition"
                 >
-                  طلب استشارة محاسبية مجانية
+                  احجز استشارة مجانية
                 </button>
               </div>
             </div>

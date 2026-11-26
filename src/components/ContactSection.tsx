@@ -124,7 +124,7 @@ ${formData.notes || 'لا توجد تفاصيل إضافية'}
   return (
     <section
       id="contact"
-      className="py-20 md:py-28 bg-white relative"
+      className="py-20 md:py-28 bg-white relative scroll-mt-20"
       dir="rtl"
     >
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -149,7 +149,7 @@ ${formData.notes || 'لا توجد تفاصيل إضافية'}
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12">
 
           {/* Contact Information */}
-          <div className="lg:col-span-5">
+          <div className="lg:col-span-5 order-2 lg:order-1">
             <div className="p-6 sm:p-8 rounded-3xl bg-slate-50 border border-slate-200/80 shadow-soft">
 
               <h3 className="text-xl font-bold text-brand-dark mb-6">
@@ -292,7 +292,10 @@ ${formData.notes || 'لا توجد تفاصيل إضافية'}
           </div>
 
           {/* Consultation Form */}
-          <div className="lg:col-span-7">
+          <div
+            id="consultation-form"
+            className="lg:col-span-7 order-1 lg:order-2 scroll-mt-24"
+          >
             <div className="bg-white rounded-3xl p-6 sm:p-10 border border-slate-200 shadow-card">
 
               {submitted ? (
