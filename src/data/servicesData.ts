@@ -230,12 +230,12 @@ export const SOCIAL_LINKS: SocialLinkItem[] = [
     url: 'https://www.facebook.com/FSAudit',
     ariaLabel: 'تابعنا على فيسبوك',
   },
-  // {
-  //   id: 'instagram',
-  //   name: 'Instagram',
-  //   url: 'https://www.instagram.com/fs12345_1?igsh=MTVldWEwajMybTBhNw%3D%3D&fbclid=IwY2xjawWCrn5leHRuA2FlbQIxMABwZG9mAWJyaWQRMU1MNVc0Z0VDeEtSR1hER0JzcnRjBmFwcF9pZBAyMjIwMzkxNzg4MjAwODkyAAEf-O4c4G2O1PGn6A44_-8wIRCesoxjByefc2ovmTLM9qDkJqQFr79sjaBcFBI_aem_2skUVl099fTn3CSCpPkBmQ',
-  //   ariaLabel: 'تابعنا على إنستغرام',
-  // },
+  {
+    id: 'instagram',
+    name: 'Instagram',
+    url: 'https://www.instagram.com/mostafaabogabalchartered?utm_source=qr&bqrl=a2I0dmxvcGplNGxy',
+    ariaLabel: 'تابعنا على إنستغرام',
+  },
   // {
   //   id: 'linkedin',
   //   name: 'LinkedIn',
