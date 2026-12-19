@@ -90,8 +90,8 @@ export const Navbar: React.FC<NavbarProps> = ({ onOpenConsultation, onOpenCalcul
                     FINANCIAL
                   </span>
                 </div>
-                <span className="text-[11px] text-slate-500 font-medium">
-                  مكتب محاسبة ومراجعة قانونية 
+                <span className="text-[11px] text-slate-500 font-light">
+                  مكتب الحلول المالية للمحاسبة والمراجعة والضرائب
                 </span>
               </div>
             </a>

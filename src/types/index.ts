@@ -33,3 +33,10 @@ export interface TestimonialItem {
   text: string;
   rating: number;
 }
+
+export interface SocialLinkItem {
+  id: 'facebook' | 'instagram' | 'linkedin';
+  name: string;
+  url: string;
+  ariaLabel: string;
+}

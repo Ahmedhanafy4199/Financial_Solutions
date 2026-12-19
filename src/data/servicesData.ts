@@ -1,4 +1,4 @@
-import { ServiceItem, CompanyTypeInfo, FAQItem, TestimonialItem } from '../types';
+import { ServiceItem, CompanyTypeInfo, FAQItem, TestimonialItem, SocialLinkItem } from '../types';
 
 export const SERVICES_DATA: ServiceItem[] = [
   {
@@ -222,3 +222,33 @@ export const TESTIMONIALS_DATA: TestimonialItem[] = [
     rating: 5
   }
 ];
+
+export const SOCIAL_LINKS: SocialLinkItem[] = [
+  {
+    id: 'facebook',
+    name: 'Facebook',
+    url: 'https://www.facebook.com/FSAudit',
+    ariaLabel: 'تابعنا على فيسبوك',
+  },
+  // {
+  //   id: 'instagram',
+  //   name: 'Instagram',
+  //   url: 'https://www.instagram.com/fs12345_1?igsh=MTVldWEwajMybTBhNw%3D%3D&fbclid=IwY2xjawWCrn5leHRuA2FlbQIxMABwZG9mAWJyaWQRMU1MNVc0Z0VDeEtSR1hER0JzcnRjBmFwcF9pZBAyMjIwMzkxNzg4MjAwODkyAAEf-O4c4G2O1PGn6A44_-8wIRCesoxjByefc2ovmTLM9qDkJqQFr79sjaBcFBI_aem_2skUVl099fTn3CSCpPkBmQ',
+  //   ariaLabel: 'تابعنا على إنستغرام',
+  // },
+  // {
+  //   id: 'linkedin',
+  //   name: 'LinkedIn',
+  //   url: 'https://www.linkedin.com/',
+  //   ariaLabel: 'تابعنا على لينكد إن',
+  // },
+];
+
+export const OFFICE_LOCATION = {
+  address: '6 شارع التحرير – بجوار مترو البحوث – الدقي – الجيزة',
+  latitude: 30.00296,
+  longitude: 31.21259,
+  googleMapsUrl: 'https://www.google.com/maps?q=30.00296,31.21259',
+  directionsUrl: 'https://www.google.com/maps/dir/?api=1&destination=30.00296,31.21259',
+  embedUrl: 'https://maps.google.com/maps?q=30.00296,31.21259&hl=ar&z=15&output=embed&iwloc=near',
+} as const;

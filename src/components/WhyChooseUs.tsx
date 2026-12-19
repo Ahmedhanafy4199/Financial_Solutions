@@ -5,8 +5,8 @@ export const WhyChooseUs: React.FC = () => {
   const points = [
     {
       icon: <Award className="w-6 h-6 text-accent-red" />,
-      title: 'خبرة مهنية واعتمادات قانونية',
-      description: 'فريق عمل متمرس يضم محاسبين قانونيين ومستشارين ضرائب معتمدين ومحامين متخصصين في قانون الشركات والضرائب.'
+      title: 'خبرة مهنية ',
+      description: 'فريق عمل متمرس يضم محاسبين قانونيين ومستشارين ضرائب معتمدين في قانون الشركات والضرائب.'
     },
     {
       icon: <Lock className="w-6 h-6 text-brand-primary" />,

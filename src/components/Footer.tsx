@@ -1,5 +1,7 @@
 import React from 'react';
 import { Phone, Mail, MapPin, ChevronUp, ShieldCheck } from 'lucide-react';
+import { SocialLinks } from './SocialLinks';
+import { OFFICE_LOCATION } from '../data/servicesData';
 
 export const Footer: React.FC = () => {
   const scrollToTop = () => {
@@ -32,6 +34,11 @@ export const Footer: React.FC = () => {
             <div className="flex items-center gap-2 text-xs text-emerald-400 font-semibold pt-2">
               <ShieldCheck className="w-4 h-4" />
               <span>مكتب مسجل ومعتمد بموجب القوانين واللوائح المنظمة</span>
+            </div>
+
+            <div className="pt-2">
+              <p className="text-xs font-bold text-slate-300 mb-2.5">تابعنا على منصات التواصل:</p>
+              <SocialLinks variant="dark" />
             </div>
           </div>
 
@@ -103,7 +110,14 @@ export const Footer: React.FC = () => {
               </div>
               <div className="flex items-start gap-2">
                 <MapPin className="w-4 h-4 text-accent-red flex-shrink-0 mt-0.5" />
-                <span>6 شارع التحرير – بجوار مترو البحوث – الدقي – الجيزة</span>
+                <a
+                  href={OFFICE_LOCATION.googleMapsUrl}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="hover:text-white transition-colors leading-relaxed"
+                >
+                  6 شارع التحرير – بجوار مترو البحوث – الدقي – الجيزة
+                </a>
               </div>
             </div>
             

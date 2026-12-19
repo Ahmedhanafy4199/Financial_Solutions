@@ -50,5 +50,14 @@ describe('Application Data & Config Validation Tests', () => {
     assert.ok(footerContent.includes('+201093865290'), 'Phone number should be present');
     assert.ok(footerContent.includes('financialsoluation1919@gmail.com'), 'Email should be present');
     assert.ok(footerContent.includes('الدقي'), 'Office location should be present');
+    assert.ok(footerContent.includes('SocialLinks'), 'SocialLinks should be rendered in Footer');
+  });
+
+  test('verifies social media links include facebook, instagram, and linkedin', () => {
+    const dataContent = fs.readFileSync(path.resolve('src/data/servicesData.ts'), 'utf-8');
+    assert.ok(dataContent.includes('SOCIAL_LINKS'), 'SOCIAL_LINKS must be exported');
+    for (const id of ['facebook', 'instagram', 'linkedin']) {
+      assert.ok(dataContent.includes(`id: '${id}'`), `Expected social link '${id}' in servicesData.ts`);
+    }
   });
 });

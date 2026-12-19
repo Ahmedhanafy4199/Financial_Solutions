@@ -76,7 +76,7 @@ export const Hero: React.FC<HeroProps> = ({ onOpenConsultation, onOpenCalculator
         </div>
 
         {/* Bottom Key Numbers Grid */}
-        <div className="mt-14 sm:mt-18 pt-10 border-t border-slate-200/60 max-w-6xl mx-auto">
+        {/* <div className="mt-14 sm:mt-18 pt-10 border-t border-slate-200/60 max-w-6xl mx-auto">
           <div className="grid grid-cols-2 lg:grid-cols-4 gap-5 sm:gap-6 text-center">
             {stats.map((st, idx) => (
               <div
@@ -92,7 +92,7 @@ export const Hero: React.FC<HeroProps> = ({ onOpenConsultation, onOpenCalculator
               </div>
             ))}
           </div>
-        </div>
+        </div> */}
 
       </div>
     </section>

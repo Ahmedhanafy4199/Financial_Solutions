@@ -24,10 +24,10 @@ export const AboutSection: React.FC = () => {
                 </div>
 
                 <div className="space-y-3 pt-4 border-t border-slate-100">
-                  <div className="flex items-center gap-3 p-3 rounded-xl bg-brand-sky/50 text-xs font-bold text-brand-dark">
+                  {/* <div className="flex items-center gap-3 p-3 rounded-xl bg-brand-sky/50 text-xs font-bold text-brand-dark">
                     <TrendingUp className="w-4 h-4 text-accent-red flex-shrink-0" />
                     <span>مساعدة أكثر من 450 شركة على النمو السليم</span>
-                  </div>
+                  </div> */}
                   <div className="flex items-center gap-3 p-3 rounded-xl bg-brand-sky/50 text-xs font-bold text-brand-dark">
                     <Users className="w-4 h-4 text-brand-primary flex-shrink-0" />
                     <span>فريق متكامل من المحاسبين والمستشارين القانونيين</span>
@@ -85,10 +85,10 @@ export const AboutSection: React.FC = () => {
 
             {/* Quick check points */}
             <div className="grid grid-cols-1 sm:grid-cols-2 gap-2.5 pt-2">
-              <div className="flex items-center gap-2 text-xs font-bold text-slate-700">
+              {/* <div className="flex items-center gap-2 text-xs font-bold text-slate-700">
                 <CheckCircle2 className="w-4 h-4 text-emerald-600" />
                 <span>عضوية النقابات المهنية وهيئات المحاسبة المعتمدة</span>
-              </div>
+              </div> */}
               <div className="flex items-center gap-2 text-xs font-bold text-slate-700">
                 <CheckCircle2 className="w-4 h-4 text-emerald-600" />
                 <span>مواكبة أحدث القوانين الضريبية والأنظمة الإلكترونية</span>
