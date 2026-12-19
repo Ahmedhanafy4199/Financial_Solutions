@@ -1,5 +1,5 @@
 import React from 'react';
-import { Target, Compass, HeartHandshake, CheckCircle2, TrendingUp, Users } from 'lucide-react';
+import { Target, Compass, HeartHandshake, CheckCircle2,  Users } from 'lucide-react';
 
 export const AboutSection: React.FC = () => {
   return (

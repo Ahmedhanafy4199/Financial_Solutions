@@ -7,12 +7,12 @@ interface HeroProps {
 }
 
 export const Hero: React.FC<HeroProps> = ({ onOpenConsultation, onOpenCalculator }) => {
-  const stats = [
-    { value: '+450', label: 'شركة ومؤسسة نخدمها', color: 'text-brand-primary' },
-    { value: '+250', label: 'شركة تم تأسيسها وهيكلتها', color: 'text-accent-red' },
-    { value: '99.8%', label: 'نسبة قبول الفحوصات الضريبية', color: 'text-brand-dark' },
-    { value: '100%', label: 'سرية وأمان المعاملات المالية', color: 'text-emerald-600' },
-  ];
+  // const stats = [
+  //   { value: '+450', label: 'شركة ومؤسسة نخدمها', color: 'text-brand-primary' },
+  //   { value: '+250', label: 'شركة تم تأسيسها وهيكلتها', color: 'text-accent-red' },
+  //   { value: '99.8%', label: 'نسبة قبول الفحوصات الضريبية', color: 'text-brand-dark' },
+  //   { value: '100%', label: 'سرية وأمان المعاملات المالية', color: 'text-emerald-600' },
+  // ];
 
   return (
     <section id="hero" className="relative overflow-hidden pt-12 pb-20 md:pt-20 md:pb-28 gradient-hero pattern-grid min-h-[calc(100vh-80px)] flex flex-col justify-center">
