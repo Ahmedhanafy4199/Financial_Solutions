@@ -236,12 +236,24 @@ export const SOCIAL_LINKS: SocialLinkItem[] = [
     url: 'https://www.instagram.com/mostafaabogabalchartered?utm_source=qr&bqrl=a2I0dmxvcGplNGxy',
     ariaLabel: 'تابعنا على إنستغرام',
   },
-  // {
-  //   id: 'linkedin',
-  //   name: 'LinkedIn',
-  //   url: 'https://www.linkedin.com/',
-  //   ariaLabel: 'تابعنا على لينكد إن',
-  // },
+  {
+    id: 'linkedin',
+    name: 'LinkedIn',
+    url: 'https://www.linkedin.com/in/financial-soluation-371389458/',
+    ariaLabel: 'تابعنا على لينكد إن',
+  },
+  {
+    id: 'tiktok',
+    name: 'TikTok',
+    url: 'https://www.tiktok.com/@financialsoluatio?lang=ar',
+    ariaLabel: 'تابعنا على تيك توك',
+  },
+  {
+    id: 'google',
+    name: 'Google',
+    url: 'https://www.google.com/search?q=Financial+Solution+for+Accounting,+Auditing+and+Taxes&stick=H4sIAAAAAAAA_-NgU1I1qDA0MbUwMU9LTDGxSDY2NkixMqgwTk5MMrZMMkyyTDIxNjY2X8Rq6paZl5iXnJmYoxCcn1Nakpmfp5CWX6TgmJycX5pXkpmXrqPgWJqSCWIpJOalKIQkVqQWAwA7P9dSYQAAAA&hl=ar&mat=CbLwsve7b8crElYB88OiLxmA9htxWQzeGCCqeoJuCHLyAEK0wqaQY6CRP_qN3tLWeYptyIbbTCWWN5PCmfzqhHu3E1b1kzfkdAi9K1rmUPw5u9ccbiO9bMMXMyyqk6QXEA&authuser=0&ved=1t:350944',
+    ariaLabel: 'ملفنا على جوجل',
+  },
 ];
 
 export const OFFICE_LOCATION = {

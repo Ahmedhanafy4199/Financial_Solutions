@@ -8,6 +8,28 @@ interface SocialLinksProps {
   showLabels?: boolean;
 }
 
+const TikTokIcon: React.FC<{ className?: string }> = ({ className }) => (
+  <svg
+    viewBox="0 0 24 24"
+    fill="currentColor"
+    aria-hidden="true"
+    className={className}
+  >
+    <path d="M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 0 1-5.2 1.74 2.89 2.89 0 0 1 2.31-4.64 2.93 2.93 0 0 1 .88.13V9.4a6.84 6.84 0 0 0-1-.05A6.33 6.33 0 0 0 5.8 20.1a6.34 6.34 0 0 0 10.86-4.43V8.69a8.16 8.16 0 0 0 4.77 1.52V6.79a4.85 4.85 0 0 1-1.84-.1Z" />
+  </svg>
+);
+
+const GoogleIcon: React.FC<{ className?: string }> = ({ className }) => (
+  <svg
+    viewBox="0 0 24 24"
+    fill="currentColor"
+    aria-hidden="true"
+    className={className}
+  >
+    <path d="M21.35 11.1h-9.17v2.73h6.51c-.33 3.81-3.5 5.44-6.5 5.44C8.36 19.27 5 16.25 5 12c0-4.1 3.2-7.27 7.2-7.27 3.09 0 4.9 1.97 4.9 1.97L19 4.72S16.56 2 12.1 2C6.42 2 2.03 6.8 2.03 12c0 5.05 4.13 10 10.22 10 5.35 0 9.25-3.67 9.25-9.09 0-1.15-.15-1.81-.15-1.81Z" />
+  </svg>
+);
+
 const SOCIAL_STYLE_MAP: Record<
   SocialLinkItem['id'],
   {
@@ -31,10 +53,20 @@ const SOCIAL_STYLE_MAP: Record<
     lightHover: 'hover:bg-[#0A66C2] hover:text-white hover:border-[#0A66C2]',
     darkHover: 'hover:bg-[#0A66C2] hover:text-white hover:border-[#0A66C2]',
   },
+  tiktok: {
+    Icon: TikTokIcon,
+    lightHover: 'hover:bg-black hover:text-white hover:border-black',
+    darkHover: 'hover:bg-black hover:text-white hover:border-slate-500',
+  },
+  google: {
+    Icon: GoogleIcon,
+    lightHover: 'hover:bg-[#4285F4] hover:text-white hover:border-[#4285F4]',
+    darkHover: 'hover:bg-[#4285F4] hover:text-white hover:border-[#4285F4]',
+  },
 };
 
 /**
- * Reusable social media links list for Facebook, Instagram, and LinkedIn.
+ * Reusable social media and profile links list.
  */
 export const SocialLinks: React.FC<SocialLinksProps> = ({
   variant = 'light',

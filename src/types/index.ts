@@ -35,7 +35,7 @@ export interface TestimonialItem {
 }
 
 export interface SocialLinkItem {
-  id: 'facebook' | 'instagram' | 'linkedin';
+  id: 'facebook' | 'instagram' | 'linkedin' | 'tiktok' | 'google';
   name: string;
   url: string;
   ariaLabel: string;
