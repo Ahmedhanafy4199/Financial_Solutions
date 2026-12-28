@@ -257,7 +257,7 @@ ${formData.notes || 'لا توجد تفاصيل إضافية'}
                     </h4>
 
                     <p className="text-sm font-bold text-slate-700">
-                      الأحد - الخميس: 9:00 ص - 6:00 م
+                      الأحد - الخميس: 10:00ص - 6:00 م
                     </p>
 
                     <p className="text-[11px] text-slate-400 mt-1">

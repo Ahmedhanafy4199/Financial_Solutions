@@ -44,7 +44,7 @@ export const Navbar: React.FC<NavbarProps> = ({ onOpenConsultation, onOpenCalcul
             </a>
             <div className="flex items-center gap-1.5 text-slate-400">
               <Clock className="w-3.5 h-3.5" />
-              <span>الأحد - الخميس: 9:00 ص - 6:00 م</span>
+              <span>الأحد - الخميس: 10:00ص - 6:00 م</span>
             </div>
           </div>
           <div className="flex items-center gap-4 text-xs">
